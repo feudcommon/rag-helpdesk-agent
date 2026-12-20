@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+# Secrets & local data
+.env
+backend/data/*
+!backend/data/.gitkeep
+backend/uploads/
+backend/chroma_db/
+# Node
+node_modules/
+dist/
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/

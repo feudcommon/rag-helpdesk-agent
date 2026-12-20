@@ -1,0 +1,67 @@
+NovaNet Home Internet - Frequently Asked Questions
+
+ACCOUNT AND LOGIN
+
+Q: How do I reset my account password?
+A: Go to the NovaNet account portal and select "Forgot password". Enter the email address on your account and we will send a reset link. The link expires after 30 minutes. If it expires, request a new one.
+
+Q: How do I change the email address on my account?
+A: Sign in to the account portal, open Profile, and select Edit email. You must confirm the change using a code sent to your old email address.
+
+Q: Can I have more than one user on my account?
+A: Yes. The account owner can add up to 4 additional users under Profile > Household members. Additional users can view invoices but cannot cancel service.
+
+PLANS AND PRICING
+
+Q: What plans does NovaNet offer?
+A: NovaNet offers three plans. Basic is 100 Mbps for $29.99 per month. Plus is 500 Mbps for $49.99 per month. Gigabit is 1000 Mbps for $69.99 per month.
+
+Q: Is there a data cap?
+A: The Basic plan includes 1 TB of data per month. After 1 TB, speeds are reduced to 10 Mbps until your next billing date. The Plus and Gigabit plans have unlimited data.
+
+Q: Is there an installation fee?
+A: Standard professional installation costs $50. The fee is waived if you sign a 12-month contract. Self-installation using the NovaNet Hub X2 starter kit is free.
+
+Q: How do I upgrade or downgrade my plan?
+A: Plan changes can be made in the account portal under Plans. Upgrades take effect immediately. Downgrades take effect at the start of your next billing cycle.
+
+Q: Can I get a static IP address?
+A: Yes. A static IPv4 address is available as an add-on for $5 per month on any plan.
+
+BILLING
+
+Q: When will I receive my invoice?
+A: Invoices are emailed on the first day of every month. Payment is due within 14 days of the invoice date.
+
+Q: What happens if I pay late?
+A: A late fee of $5 is applied if payment is not received within 14 days of the invoice date. Service may be suspended after 30 days of non-payment.
+
+Q: Which payment methods are accepted?
+A: We accept Visa, Mastercard, American Express, and direct bank debit. Cash payments are not accepted.
+
+Q: How do I get a credit for an outage?
+A: If your service is down for more than 4 hours, you are eligible for a prorated credit. Request it in the account portal under Billing > Outage credit within 30 days of the outage.
+
+SUPPORT
+
+Q: How can I contact support?
+A: Phone support is available every day from 8am to 10pm at 1-800-555-0142. Live chat in the account portal is available 24 hours a day, 7 days a week.
+
+Q: How do I book a technician visit?
+A: Open the account portal, select Support > Book a visit, and choose an available time slot. Visits are free if the fault is on NovaNet equipment or lines. If the problem is with your own equipment, a $60 call-out fee applies.
+
+MOVING AND CANCELLING
+
+Q: I am moving house. Can I take my service with me?
+A: Yes. Request a service transfer at least 10 business days before your move. A transfer fee of $25 applies.
+
+Q: How do I cancel my service?
+A: Cancel in the account portal under Plans > Cancel service, or call support. There is no fee to cancel after your contract ends. Cancelling during a contract carries an early termination fee, described in the NovaNet Customer Policies document.
+
+WI-FI AND EQUIPMENT
+
+Q: What is my default Wi-Fi name and password?
+A: Both are printed on the label on the underside of your NovaNet Hub X2. The network name looks like NovaNet-A1B2.
+
+Q: How often does the router update its software?
+A: The NovaNet Hub X2 installs firmware updates automatically at 3am local time. You do not need to do anything.

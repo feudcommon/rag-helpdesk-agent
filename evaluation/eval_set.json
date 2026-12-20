@@ -1,0 +1,351 @@
+{
+  "description": "Retrieval evaluation set for the NovaNet sample documents. For answerable questions, a retrieved chunk counts as a hit when it comes from expected_file and its text contains must_contain (case-insensitive). Unanswerable questions have no supporting document and should be refused.",
+  "items": [
+    {
+      "id": "a01",
+      "question": "How do I reset my account password?",
+      "answerable": true,
+      "expected_file": "novanet_faq.txt",
+      "must_contain": "Forgot password",
+      "category": "paraphrase"
+    },
+    {
+      "id": "a02",
+      "question": "How long is the password reset link valid?",
+      "answerable": true,
+      "expected_file": "novanet_faq.txt",
+      "must_contain": "expires after 30 minutes",
+      "category": "numeric"
+    },
+    {
+      "id": "a03",
+      "question": "How many extra users can I add to my account?",
+      "answerable": true,
+      "expected_file": "novanet_faq.txt",
+      "must_contain": "up to 4 additional users",
+      "category": "numeric"
+    },
+    {
+      "id": "a04",
+      "question": "What is the price of the Plus plan?",
+      "answerable": true,
+      "expected_file": "novanet_faq.txt",
+      "must_contain": "$49.99",
+      "category": "numeric"
+    },
+    {
+      "id": "a05",
+      "question": "How fast is the Basic plan?",
+      "answerable": true,
+      "expected_file": "novanet_faq.txt",
+      "must_contain": "Basic is 100 Mbps",
+      "category": "numeric"
+    },
+    {
+      "id": "a06",
+      "question": "Is there a data limit on the Gigabit plan?",
+      "answerable": true,
+      "expected_file": "novanet_faq.txt",
+      "must_contain": "Plus and Gigabit plans have unlimited data",
+      "category": "paraphrase"
+    },
+    {
+      "id": "a07",
+      "question": "Does installation cost anything?",
+      "answerable": true,
+      "expected_file": "novanet_faq.txt",
+      "must_contain": "installation costs $50",
+      "category": "paraphrase"
+    },
+    {
+      "id": "a08",
+      "question": "When do plan downgrades take effect?",
+      "answerable": true,
+      "expected_file": "novanet_faq.txt",
+      "must_contain": "Downgrades take effect at the start of your next billing cycle",
+      "category": "paraphrase"
+    },
+    {
+      "id": "a09",
+      "question": "How much is a static IP address?",
+      "answerable": true,
+      "expected_file": "novanet_faq.txt",
+      "must_contain": "$5 per month",
+      "category": "numeric"
+    },
+    {
+      "id": "a10",
+      "question": "When are invoices sent out?",
+      "answerable": true,
+      "expected_file": "novanet_faq.txt",
+      "must_contain": "first day of every month",
+      "category": "paraphrase"
+    },
+    {
+      "id": "a11",
+      "question": "What is the late payment fee?",
+      "answerable": true,
+      "expected_file": "novanet_faq.txt",
+      "must_contain": "late fee of $5",
+      "category": "numeric"
+    },
+    {
+      "id": "a12",
+      "question": "Which payment methods do you take?",
+      "answerable": true,
+      "expected_file": "novanet_faq.txt",
+      "must_contain": "American Express",
+      "category": "paraphrase"
+    },
+    {
+      "id": "a13",
+      "question": "How do I get a credit after an outage?",
+      "answerable": true,
+      "expected_file": "novanet_faq.txt",
+      "must_contain": "Outage credit",
+      "category": "paraphrase"
+    },
+    {
+      "id": "a14",
+      "question": "What are the phone support hours?",
+      "answerable": true,
+      "expected_file": "novanet_faq.txt",
+      "must_contain": "8am to 10pm",
+      "category": "numeric"
+    },
+    {
+      "id": "a15",
+      "question": "How much does a technician visit cost if the fault is my own equipment?",
+      "answerable": true,
+      "expected_file": "novanet_faq.txt",
+      "must_contain": "$60 call-out fee",
+      "category": "numeric"
+    },
+    {
+      "id": "a16",
+      "question": "How much notice do I need to give to transfer service when moving house?",
+      "answerable": true,
+      "expected_file": "novanet_faq.txt",
+      "must_contain": "at least 10 business days",
+      "category": "numeric"
+    },
+    {
+      "id": "a17",
+      "question": "What is the fee for transferring my service to a new address?",
+      "answerable": true,
+      "expected_file": "novanet_faq.txt",
+      "must_contain": "transfer fee of $25",
+      "category": "numeric"
+    },
+    {
+      "id": "a18",
+      "question": "Where can I find my default Wi-Fi password?",
+      "answerable": true,
+      "expected_file": "novanet_faq.txt",
+      "must_contain": "label on the underside",
+      "category": "paraphrase"
+    },
+    {
+      "id": "a19",
+      "question": "What does ERR-4012 mean?",
+      "answerable": true,
+      "expected_file": "novanet_router_troubleshooting.docx",
+      "must_contain": "ERR-4012 | No WAN signal",
+      "category": "exact_code"
+    },
+    {
+      "id": "a20",
+      "question": "My router shows ERR-5003, what should I do?",
+      "answerable": true,
+      "expected_file": "novanet_router_troubleshooting.docx",
+      "must_contain": "Activate device",
+      "category": "exact_code"
+    },
+    {
+      "id": "a21",
+      "question": "What should I do about error ERR-7000?",
+      "answerable": true,
+      "expected_file": "novanet_router_troubleshooting.docx",
+      "must_contain": "Do not unplug the router",
+      "category": "exact_code"
+    },
+    {
+      "id": "a22",
+      "question": "What does a blinking red Internet light mean?",
+      "answerable": true,
+      "expected_file": "novanet_router_troubleshooting.docx",
+      "must_contain": "No signal from NovaNet",
+      "category": "paraphrase"
+    },
+    {
+      "id": "a23",
+      "question": "How do I factory reset the Hub X2?",
+      "answerable": true,
+      "expected_file": "novanet_router_troubleshooting.docx",
+      "must_contain": "hold the reset button on the back for 10 seconds",
+      "category": "paraphrase"
+    },
+    {
+      "id": "a24",
+      "question": "Which DNS server should I use temporarily if websites will not load?",
+      "answerable": true,
+      "expected_file": "novanet_router_troubleshooting.docx",
+      "must_contain": "1.1.1.1",
+      "category": "exact_code"
+    },
+    {
+      "id": "a25",
+      "question": "What is the address of the router admin page?",
+      "answerable": true,
+      "expected_file": "novanet_router_troubleshooting.docx",
+      "must_contain": "192.168.1.1",
+      "category": "exact_code"
+    },
+    {
+      "id": "a26",
+      "question": "Why is my Wi-Fi speed lower than my plan speed?",
+      "answerable": true,
+      "expected_file": "novanet_router_troubleshooting.docx",
+      "must_contain": "Ethernet cable",
+      "category": "paraphrase"
+    },
+    {
+      "id": "a27",
+      "question": "What does it mean when the Wi-Fi light is off?",
+      "answerable": true,
+      "expected_file": "novanet_router_troubleshooting.docx",
+      "must_contain": "Wi-Fi is turned off",
+      "category": "paraphrase"
+    },
+    {
+      "id": "a28",
+      "question": "What should I do if my router smells of burning?",
+      "answerable": true,
+      "expected_file": "novanet_router_troubleshooting.docx",
+      "must_contain": "Unplug the router immediately",
+      "category": "paraphrase"
+    },
+    {
+      "id": "a29",
+      "question": "How long do I have to return the router after cancelling?",
+      "answerable": true,
+      "expected_file": "novanet_customer_policies.pdf",
+      "must_contain": "returned within 14 days",
+      "category": "paraphrase"
+    },
+    {
+      "id": "a30",
+      "question": "How much am I charged if I do not return the equipment?",
+      "answerable": true,
+      "expected_file": "novanet_customer_policies.pdf",
+      "must_contain": "will be charged at $120",
+      "category": "numeric"
+    },
+    {
+      "id": "a31",
+      "question": "What uptime does NovaNet guarantee?",
+      "answerable": true,
+      "expected_file": "novanet_customer_policies.pdf",
+      "must_contain": "99.9 percent",
+      "category": "numeric"
+    },
+    {
+      "id": "a32",
+      "question": "What is the early termination fee?",
+      "answerable": true,
+      "expected_file": "novanet_customer_policies.pdf",
+      "must_contain": "$10 per remaining month",
+      "category": "numeric"
+    },
+    {
+      "id": "a33",
+      "question": "How long are connection logs kept?",
+      "answerable": true,
+      "expected_file": "novanet_customer_policies.pdf",
+      "must_contain": "kept for 12 months",
+      "category": "numeric"
+    },
+    {
+      "id": "a34",
+      "question": "How long is the money-back guarantee period?",
+      "answerable": true,
+      "expected_file": "novanet_customer_policies.pdf",
+      "must_contain": "within 30 days of activation",
+      "category": "numeric"
+    },
+    {
+      "id": "a35",
+      "question": "Can I run a public server on a residential plan?",
+      "answerable": true,
+      "expected_file": "novanet_customer_policies.pdf",
+      "must_contain": "Running public servers",
+      "category": "paraphrase"
+    },
+    {
+      "id": "a36",
+      "question": "How long does a refund take to arrive?",
+      "answerable": true,
+      "expected_file": "novanet_customer_policies.pdf",
+      "must_contain": "within 10 business days",
+      "category": "numeric"
+    },
+    {
+      "id": "a37",
+      "question": "Who do I email to have my personal data deleted?",
+      "answerable": true,
+      "expected_file": "novanet_customer_policies.pdf",
+      "must_contain": "privacy@novanet.example",
+      "category": "exact_code"
+    },
+    {
+      "id": "u01",
+      "question": "Do you sell mobile phone plans?",
+      "answerable": false
+    },
+    {
+      "id": "u02",
+      "question": "Who is the CEO of NovaNet?",
+      "answerable": false
+    },
+    {
+      "id": "u03",
+      "question": "Do you offer a student discount?",
+      "answerable": false
+    },
+    {
+      "id": "u04",
+      "question": "What will the weather be like tomorrow?",
+      "answerable": false
+    },
+    {
+      "id": "u05",
+      "question": "How do I set up port forwarding on the Hub X2?",
+      "answerable": false
+    },
+    {
+      "id": "u06",
+      "question": "Do you provide TV streaming packages?",
+      "answerable": false
+    },
+    {
+      "id": "u07",
+      "question": "How do I connect a PlayStation to the Hub X2?",
+      "answerable": false
+    },
+    {
+      "id": "u08",
+      "question": "What is the capital of France?",
+      "answerable": false
+    },
+    {
+      "id": "u09",
+      "question": "Where are the NovaNet office locations?",
+      "answerable": false
+    },
+    {
+      "id": "u10",
+      "question": "Can you recommend a good VPN service?",
+      "answerable": false
+    }
+  ]
+}
